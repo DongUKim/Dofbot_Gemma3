@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>DOFBOT Camera Stream</title>
+  <style>
+    body { background:#111; color:#eee; font-family:system-ui, sans-serif; text-align:center; }
+    img { width: 90vw; max-width: 960px; border-radius: 12px; }
+    .wrap { margin: 32px auto; }
+    a { color:#9cf; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>DOFBOT Camera Stream</h1>
+    <p><a href="/snapshot" target="_blank">/snapshot</a> (단일 이미지) • <a href="/health" target="_blank">/health</a></p>
+    <img src="/video_feed" />
+    <p>PC에서는 <code>http://ROBOT_IP:5000/video_feed</code> 로 직접 열어 캡처할 수 있습니다.</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Request
+int64[] dof_goal
+---
+# Result
+string goal
+---
+# Feedback
+int64 dof1_now
+int64 dof2_now
+int64 dof3_now
+int64 dof4_now
+int64 dof5_now
+int64 dof6_now
+string feedback
